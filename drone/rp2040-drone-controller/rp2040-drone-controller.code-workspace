@@ -1,0 +1,25 @@
+{
+  "folders": [
+    {
+      "name": "Root (Docs & Spec)",
+      "path": "."
+    },
+    {
+      "name": "Firmware (PlatformIO RP2040)",
+      "path": "firmware"
+    },
+    {
+      "name": "Processing UI",
+      "path": "processing/drone_controller_ui"
+    },
+    {
+      "name": "Python ML",
+      "path": "ml"
+    }
+  ],
+  "settings": {
+    "files.encoding": "utf8",
+    "python.defaultInterpreterPath": "${workspaceFolder:Python ML}/.venv/bin/python",
+    "platformio-ide.useBuiltinPIOCore": true
+  }
+}
