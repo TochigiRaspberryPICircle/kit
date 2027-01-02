@@ -1,0 +1,20 @@
+# PlatformIO
+firmware/.pio/
+firmware/.vscode/.browse.c_cpp.db*
+firmware/.vscode/c_cpp_properties.json
+firmware/.vscode/launch.json
+firmware/.vscode/ipch
+
+# Python
+ml/.venv/
+ml/__pycache__/
+ml/*.pyc
+ml/data/*.csv
+ml/data/*.png
+
+# Processing local calibration/settings
+processing/drone_controller_ui/ui_settings.json
+
+# OS / Editor
+.DS_Store
+*.swp

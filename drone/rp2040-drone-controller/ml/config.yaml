@@ -1,0 +1,21 @@
+# RP2040 ドローン機械学習 & 同定設定
+serial:
+  baudrate: 115200
+  timeout_sec: 1.0
+  ping_interval_sec: 0.3
+
+motor_identification:
+  min_active_pwm: 120
+  other_motor_max_pwm: 20
+  min_samples_per_motor: 10
+  gyro_weight: 0.15
+
+hover_training:
+  min_throttle: 100
+  max_level_tilt_deg: 6.0
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  ridge_alphas: [0.1, 1.0, 10.0, 100.0]
+  trim_a_clip: [-250.0, 250.0]
+  trim_b_clip: [-0.35, 0.35]
